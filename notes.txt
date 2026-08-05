@@ -1,0 +1,3 @@
+git branch -a // list all branches
+git checkout -b feature/newBranch // create a new branch
+git checkout branchName // switching to an existing branch
